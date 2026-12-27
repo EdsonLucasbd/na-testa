@@ -1,10 +1,11 @@
 'use client'
 
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { ArrowDown, ArrowLeft, ArrowUp, Clock3, Sparkles, Volume2 } from 'lucide-react'
+import { ArrowDown, ArrowLeft, ArrowUp, Clock3, Sparkles } from 'lucide-react'
 import deckData from '@/data/baralhos.json'
 import { drawRound, type Category } from '@/lib/decks'
 import { PwaPrompt } from '@/components/pwa-prompt'
+import { ShareGame } from '@/components/share-game'
 
 const colors = ['peach', 'lilac', 'lime', 'blue', 'pink', 'sand', 'mint', 'sky', 'rose', 'gold']
 const categories: Category[] = (deckData as Omit<Category, 'color'>[]).map((item, index) => ({ ...item, color: colors[index % colors.length] }))
@@ -26,7 +27,6 @@ export default function Page() {
   const [count, setCount] = useState(3)
   const [tilt, setTilt] = useState(false)
   const [flash, setFlash] = useState<'correct' | 'skip' | null>(null)
-  const [hint, setHint] = useState(false)
   const armed = useRef(true)
   const currentDeck = useRef<Category['cards']>([])
   const currentIndex = useRef(0)
@@ -184,9 +184,8 @@ export default function Page() {
 
   if (phase === 'result') return <main className="app-shell result-shell"><header className="brand"><div className="brand-mark">nt<span>!</span></div><span>NA TESTA</span></header><section className="result-card"><div className="result-spark">✨</div><p className="eyebrow">FIM DE RODADA</p><h1>Mandou bem!</h1><p className="result-sub">{roundCategory.emoji} {roundCategory.name}</p><div className="score-box"><div><strong>{correctCount}</strong><span>acertos</span></div><div className="score-divider"/><div><strong>{score}</strong><span>pontos</span></div></div><div className="review"><p>RESUMO DA RODADA · TOQUE PARA CORRIGIR</p>{results.map((r,i)=><button className="review-row" key={`${r.word}-${i}`} onClick={()=>toggleResult(r.word)}><span>{r.correct?'✓':'↗'}</span>{r.word}<b className={r.correct?'yes':'no'}>{r.correct?'ACERTO':'PULOU'}</b></button>)}</div><button className="primary-btn" onClick={goHome}>Jogar de novo <span>→</span></button></section></main>
 
-  return <main className="app-shell"><header className="brand"><div className="brand-mark">nt<span>!</span></div><span>NA TESTA</span><div className="brand-line"/><button className="sound-button" aria-label="Som" onClick={() => setHint(!hint)}><Volume2 size={17}/></button></header>
+  return <main className="app-shell"><header className="brand"><div className="brand-mark">nt<span>!</span></div><span>NA TESTA</span><div className="brand-line"/><ShareGame /></header>
     {phase === 'home' ? <><section className="hero"><div className="hero-copy"><p className="eyebrow"><Sparkles size={14}/> A FESTA COMEÇA AGORA</p><h1>Quem é você<br/>dessa vez<span>?</span></h1><p className="hero-sub">Coloque o celular na testa.<br/>A turma dá as dicas. Você adivinha!</p></div><div className="hero-art"><div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="phone-card"><div className="phone-notch"/><span>🤔</span><small>QUEM SOU EU?</small></div><span className="float-emoji e1">🐸</span><span className="float-emoji e2">🎸</span><span className="float-emoji e3">🍕</span><span className="float-emoji e4">🦸</span></div></section><section className="choose"><div className="section-title"><div><p className="eyebrow">ESCOLHA SEU BARALHO</p><h2>Qual vai ser?</h2></div><span className="deck-count">{selectableCategories.length} baralhos</span></div><div className="category-grid">{selectableCategories.map((item, i)=><button key={item.id} className={`category-card ${item.color} ${category.id===item.id?'selected':''}`} onClick={()=>setCategory(item)}><span className="category-emoji">{item.emoji}</span><span className="category-name">{item.name}</span><span className="category-meta">{item.id === 'aleatorio' ? 'surpresa' : `${item.cards.length} cartas`} <span>↗</span></span><span className="card-index">{String(i + 1).padStart(2, '0')}</span></button>)}</div><button className="primary-btn home-start" onClick={()=>setPhase('config')}>Bora jogar <span>→</span></button><p className="offline-note"><span/> Pronto pra jogar, até sem internet</p></section></> : <section className="config-panel"><button className="back-link" onClick={goHome}><ArrowLeft size={17}/> VOLTAR</button><p className="eyebrow">PREPARA A TURMA</p><h1>Quase lá<span>.</span></h1><div className="config-category"><span>{category.emoji}</span><div><small>BARALHO</small><strong>{category.name}</strong></div><button onClick={goHome}>Trocar</button></div><div className="config-group"><label>Tempo da rodada</label><div className="option-row">{[30,60,90].map(n=><button key={n} className={duration===n?'active':''} onClick={()=>setDuration(n)}>{n===60?'1 min':`${n} s`}</button>)}</div></div><div className="config-group"><label>Cartas por rodada</label><div className="option-row">{[5,8,10].map(n=><button key={n} className={wordsPerRound===n?'active':''} onClick={()=>setWordsPerRound(n)}>{n} cartas</button>)}</div></div><div className="how-to"><span>💡</span><p><b>Como funciona?</b><br/>Celular na testa. Incline para baixo quando acertar e para cima para pular. Sem sensor? Toque nos botões.</p></div><button className="primary-btn config-start" onClick={start}>Começar rodada <span>→</span></button></section>}
     <PwaPrompt visible={phase === 'home'} />
-    {hint && <div className="toast">Sem cadastro, direto ao ponto ✨</div>}
   </main>
 }
