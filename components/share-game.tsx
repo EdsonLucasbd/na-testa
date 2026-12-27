@@ -3,8 +3,10 @@
 import { useEffect, useState } from 'react'
 import { Check, Copy, Share2, X } from 'lucide-react'
 import { QRCodeSVG } from 'qrcode.react'
+import { encodeDeckForLink } from '@/lib/deck-link'
+import type { SharedDeck } from '@/lib/deck-schema'
 
-export function ShareGame() {
+export function ShareGame({ deck }: { deck?: SharedDeck }) {
   const [open, setOpen] = useState(false)
   const [url, setUrl] = useState('')
   const [copied, setCopied] = useState(false)
@@ -18,7 +20,7 @@ export function ShareGame() {
 
   async function share() {
     if (!url) return
-    const content = { title: 'Na Testa', text: 'Bora jogar Na Testa comigo?', url }
+    const content = { title: deck ? `${deck.name} · Na Testa` : 'Na Testa', text: deck ? `Fiz um baralho “${deck.name}” para jogar Na Testa.` : 'Bora jogar Na Testa comigo?', url }
     if (navigator.share) {
       try { await navigator.share(content) } catch { /* The player may dismiss the native share sheet. */ }
       return
@@ -27,10 +29,13 @@ export function ShareGame() {
   }
 
   function openShare() {
-    setUrl(window.location.origin)
+    const base = `${window.location.origin}${window.location.pathname}${window.location.search}`
+    setUrl(deck ? `${base}#deck=${encodeDeckForLink(deck)}` : base)
     setCopied(false)
     setOpen(true)
   }
+
+  const canShowQr = url ? new TextEncoder().encode(url).length <= 2200 : false
 
   async function copyLink() {
     if (!url) return
@@ -49,8 +54,9 @@ export function ShareGame() {
         <div className="share-mark">nt<span>!</span></div>
         <p className="eyebrow">CHAME A TURMA</p>
         <h2 id="share-title">O jogo fica melhor junto.</h2>
-        <p className="share-subtitle">Aponte a câmera para entrar no Na Testa.</p>
-        {url && <div className="qr-frame"><QRCodeSVG value={url} size={208} level="M" marginSize={2} title="QR code para abrir o Na Testa" /></div>}
+        <p className="share-subtitle">{deck ? 'Compartilhe este baralho com a turma.' : 'Aponte a câmera para entrar no Na Testa.'}</p>
+        {url && canShowQr && <div className="qr-frame"><QRCodeSVG value={url} size={208} level="M" marginSize={2} title="QR code para abrir o Na Testa" /></div>}
+        {url && !canShowQr && <p className="qr-too-long">Este baralho é longo para um QR code. Use o botão de compartilhar ou copie o link.</p>}
         <div className="share-url">{url}</div>
         <div className="share-actions">
           <button className="primary-btn" onClick={share}><Share2 size={16}/> Compartilhar <span>→</span></button>
