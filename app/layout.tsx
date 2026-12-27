@@ -1,15 +1,16 @@
-import { Geist, Geist_Mono, Inter } from "next/font/google"
+import type { Metadata } from 'next'
 
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
+import { SerwistProvider } from '@serwist/turbopack/react'
 import { cn } from "@/lib/utils";
 
-const inter = Inter({subsets:['latin'],variable:'--font-sans'})
-
-const fontMono = Geist_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-})
+export const metadata: Metadata = {
+  title: 'Na Testa — Quem é você dessa vez?',
+  description: 'Coloque o celular na testa, receba as dicas e adivinhe. Um jogo de festa para jogar com a turma.',
+  applicationName: 'Na Testa',
+  appleWebApp: { capable: true, title: 'Na Testa', statusBarStyle: 'default' },
+}
 
 export default function RootLayout({
   children,
@@ -18,12 +19,14 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="pt-BR"
       suppressHydrationWarning
-      className={cn("antialiased", fontMono.variable, "font-sans", inter.variable)}
+      className={cn("antialiased", "font-sans")}
     >
       <body>
-        <ThemeProvider>{children}</ThemeProvider>
+        <SerwistProvider swUrl="/serwist/sw.js" reloadOnOnline={false} options={{ scope: '/', updateViaCache: 'none' }}>
+          <ThemeProvider>{children}</ThemeProvider>
+        </SerwistProvider>
       </body>
     </html>
   )

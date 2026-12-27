@@ -1,0 +1,5072 @@
+[
+  {
+    "id": "animais",
+    "name": "Animais",
+    "emoji": "🐾",
+    "cards": [
+      {
+        "id": "animais-001",
+        "text": "Cachorro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-002",
+        "text": "Gato",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-003",
+        "text": "Elefante",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-004",
+        "text": "Leão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-005",
+        "text": "Girafa",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-006",
+        "text": "Macaco",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-007",
+        "text": "Zebra",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-008",
+        "text": "Tigre",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-009",
+        "text": "Urso",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-010",
+        "text": "Coelho",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-011",
+        "text": "Cavalo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-012",
+        "text": "Vaca",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-013",
+        "text": "Porco",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-014",
+        "text": "Galinha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-015",
+        "text": "Pato",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-016",
+        "text": "Ovelha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-017",
+        "text": "Tubarão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-018",
+        "text": "Baleia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-019",
+        "text": "Golfinho",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-020",
+        "text": "Polvo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-021",
+        "text": "Cobra",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-022",
+        "text": "Jacaré",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-023",
+        "text": "Tartaruga",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-024",
+        "text": "Sapo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-025",
+        "text": "Coruja",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-026",
+        "text": "Papagaio",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-027",
+        "text": "Pinguim",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-028",
+        "text": "Abelha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-029",
+        "text": "Formiga",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-030",
+        "text": "Borboleta",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-031",
+        "text": "Mosquito",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-032",
+        "text": "Barata",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-033",
+        "text": "Aranha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-034",
+        "text": "Canguru",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-035",
+        "text": "Panda",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-036",
+        "text": "Rato",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-037",
+        "text": "Morcego",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-038",
+        "text": "Lobo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-039",
+        "text": "Camelo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-040",
+        "text": "Gorila",
+        "difficulty": "facil"
+      },
+      {
+        "id": "animais-041",
+        "text": "Cabra",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-042",
+        "text": "Burro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-043",
+        "text": "Peru",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-044",
+        "text": "Ganso",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-045",
+        "text": "Caranguejo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-046",
+        "text": "Lagosta",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-047",
+        "text": "Água-viva",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-048",
+        "text": "Estrela-do-mar",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-049",
+        "text": "Cavalo-marinho",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-050",
+        "text": "Foca",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-051",
+        "text": "Lagartixa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-052",
+        "text": "Camaleão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-053",
+        "text": "Rã",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-054",
+        "text": "Águia",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-055",
+        "text": "Tucano",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-056",
+        "text": "Arara",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-057",
+        "text": "Flamingo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-058",
+        "text": "Avestruz",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-059",
+        "text": "Pavão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-060",
+        "text": "Beija-flor",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-061",
+        "text": "Joaninha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-062",
+        "text": "Escorpião",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-063",
+        "text": "Grilo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-064",
+        "text": "Capivara",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-065",
+        "text": "Onça-pintada",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-066",
+        "text": "Tatu",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-067",
+        "text": "Bicho-preguiça",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-068",
+        "text": "Raposa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-069",
+        "text": "Veado",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-070",
+        "text": "Esquilo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-071",
+        "text": "Porco-espinho",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-072",
+        "text": "Hamster",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-073",
+        "text": "Rinoceronte",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-074",
+        "text": "Hipopótamo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-075",
+        "text": "Coala",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-076",
+        "text": "Hiena",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-077",
+        "text": "Pombo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-078",
+        "text": "Urubu",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-079",
+        "text": "Cisne",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-080",
+        "text": "Piranha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "animais-081",
+        "text": "Iguana",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-082",
+        "text": "Salamandra",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-083",
+        "text": "Dragão-de-komodo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-084",
+        "text": "Libélula",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-085",
+        "text": "Tamanduá",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-086",
+        "text": "Lobo-guará",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-087",
+        "text": "Mico-leão-dourado",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-088",
+        "text": "Anta",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-089",
+        "text": "Quati",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-090",
+        "text": "Gambá",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-091",
+        "text": "Castor",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-092",
+        "text": "Guaxinim",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-093",
+        "text": "Suricato",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-094",
+        "text": "Búfalo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-095",
+        "text": "Ornitorrinco",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-096",
+        "text": "Peixe-boi",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-097",
+        "text": "Morsa",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-098",
+        "text": "Lhama",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-099",
+        "text": "Alce",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "animais-100",
+        "text": "Gaivota",
+        "difficulty": "dificil"
+      }
+    ]
+  },
+  {
+    "id": "filmes",
+    "name": "Filmes",
+    "emoji": "🎬",
+    "cards": [
+      {
+        "id": "filmes-001",
+        "text": "Titanic",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-002",
+        "text": "Avatar",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-003",
+        "text": "O Rei Leão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-004",
+        "text": "Shrek",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-005",
+        "text": "Toy Story",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-006",
+        "text": "Frozen",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-007",
+        "text": "Procurando Nemo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-008",
+        "text": "Jurassic Park",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-009",
+        "text": "Harry Potter e a Pedra Filosofal",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-010",
+        "text": "Star Wars",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-011",
+        "text": "Vingadores: Ultimato",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-012",
+        "text": "Homem-Aranha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-013",
+        "text": "Pantera Negra",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-014",
+        "text": "Homem de Ferro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-015",
+        "text": "Os Incríveis",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-016",
+        "text": "Carros",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-017",
+        "text": "Moana",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-018",
+        "text": "Aladdin",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-019",
+        "text": "A Bela e a Fera",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-020",
+        "text": "A Pequena Sereia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-021",
+        "text": "Branca de Neve",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-022",
+        "text": "Cinderela",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-023",
+        "text": "Madagascar",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-024",
+        "text": "A Era do Gelo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-025",
+        "text": "Kung Fu Panda",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-026",
+        "text": "Meu Malvado Favorito",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-027",
+        "text": "Esqueceram de Mim",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-028",
+        "text": "Velozes e Furiosos",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-029",
+        "text": "Barbie",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-030",
+        "text": "O Auto da Compadecida",
+        "difficulty": "facil"
+      },
+      {
+        "id": "filmes-031",
+        "text": "Matrix",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-032",
+        "text": "O Senhor dos Anéis",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-033",
+        "text": "Batman: O Cavaleiro das Trevas",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-034",
+        "text": "Coringa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-035",
+        "text": "Deadpool",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-036",
+        "text": "Mulher-Maravilha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-037",
+        "text": "Divertida Mente",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-038",
+        "text": "Up: Altas Aventuras",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-039",
+        "text": "Ratatouille",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-040",
+        "text": "Monstros S.A.",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-041",
+        "text": "WALL-E",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-042",
+        "text": "Viva: A Vida é uma Festa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-043",
+        "text": "Encanto",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-044",
+        "text": "Como Treinar o Seu Dragão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-045",
+        "text": "De Volta para o Futuro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-046",
+        "text": "E.T.",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-047",
+        "text": "Indiana Jones",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-048",
+        "text": "Rocky",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-049",
+        "text": "Karatê Kid",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-050",
+        "text": "Os Caça-Fantasmas",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-051",
+        "text": "Ghost",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-052",
+        "text": "Forrest Gump",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-053",
+        "text": "It: A Coisa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-054",
+        "text": "Pânico",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-055",
+        "text": "Invocação do Mal",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-056",
+        "text": "Cidade de Deus",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-057",
+        "text": "Tropa de Elite",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-058",
+        "text": "Minha Mãe é uma Peça",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-059",
+        "text": "Se Eu Fosse Você",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-060",
+        "text": "2 Filhos de Francisco",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-061",
+        "text": "Ainda Estou Aqui",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-062",
+        "text": "Missão: Impossível",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-063",
+        "text": "Piratas do Caribe",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-064",
+        "text": "Transformers",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-065",
+        "text": "Crepúsculo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-066",
+        "text": "Jogos Vorazes",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-067",
+        "text": "As Branquelas",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-068",
+        "text": "Click",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-069",
+        "text": "Gente Grande",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-070",
+        "text": "O Máskara",
+        "difficulty": "medio"
+      },
+      {
+        "id": "filmes-071",
+        "text": "Curtindo a Vida Adoidado",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-072",
+        "text": "Dirty Dancing",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-073",
+        "text": "O Poderoso Chefão",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-074",
+        "text": "Clube da Luta",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-075",
+        "text": "Gladiador",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-076",
+        "text": "A Origem",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-077",
+        "text": "Interestelar",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-078",
+        "text": "O Resgate do Soldado Ryan",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-079",
+        "text": "À Procura da Felicidade",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-080",
+        "text": "Náufrago",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-081",
+        "text": "O Show de Truman",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-082",
+        "text": "O Exorcista",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-083",
+        "text": "O Iluminado",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-084",
+        "text": "Psicose",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-085",
+        "text": "Alien",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-086",
+        "text": "Jogos Mortais",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-087",
+        "text": "Um Lugar Silencioso",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-088",
+        "text": "O Sexto Sentido",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-089",
+        "text": "Central do Brasil",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-090",
+        "text": "Carandiru",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-091",
+        "text": "Que Horas Ela Volta?",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-092",
+        "text": "Oppenheimer",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-093",
+        "text": "John Wick",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-094",
+        "text": "Duna",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-095",
+        "text": "Debi & Lóide",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-096",
+        "text": "Se Beber, Não Case!",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-097",
+        "text": "O Diabo Veste Prada",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-098",
+        "text": "Meninas Malvadas",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-099",
+        "text": "La La Land",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "filmes-100",
+        "text": "Mamma Mia!",
+        "difficulty": "dificil"
+      }
+    ]
+  },
+  {
+    "id": "profissoes",
+    "name": "Profissões",
+    "emoji": "💼",
+    "cards": [
+      {
+        "id": "profissoes-001",
+        "text": "Médico",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-002",
+        "text": "Professor",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-003",
+        "text": "Bombeiro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-004",
+        "text": "Policial",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-005",
+        "text": "Dentista",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-006",
+        "text": "Enfermeiro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-007",
+        "text": "Advogado",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-008",
+        "text": "Engenheiro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-009",
+        "text": "Veterinário",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-010",
+        "text": "Cozinheiro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-011",
+        "text": "Padeiro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-012",
+        "text": "Garçom",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-013",
+        "text": "Pedreiro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-014",
+        "text": "Eletricista",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-015",
+        "text": "Pintor",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-016",
+        "text": "Mecânico",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-017",
+        "text": "Ator",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-018",
+        "text": "Cantor",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-019",
+        "text": "Dançarino",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-020",
+        "text": "Palhaço",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-021",
+        "text": "Mágico",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-022",
+        "text": "Piloto de avião",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-023",
+        "text": "Motorista de ônibus",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-024",
+        "text": "Taxista",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-025",
+        "text": "Carteiro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-026",
+        "text": "Astronauta",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-027",
+        "text": "Fotógrafo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-028",
+        "text": "Cabeleireiro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-029",
+        "text": "Juiz",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-030",
+        "text": "Pescador",
+        "difficulty": "facil"
+      },
+      {
+        "id": "profissoes-031",
+        "text": "Arquiteto",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-032",
+        "text": "Açougueiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-033",
+        "text": "Confeiteiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-034",
+        "text": "Barman",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-035",
+        "text": "Pizzaiolo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-036",
+        "text": "Feirante",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-037",
+        "text": "Sorveteiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-038",
+        "text": "Encanador",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-039",
+        "text": "Marceneiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-040",
+        "text": "Borracheiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-041",
+        "text": "Chaveiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-042",
+        "text": "Malabarista",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-043",
+        "text": "Humorista",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-044",
+        "text": "DJ",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-045",
+        "text": "Maestro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-046",
+        "text": "Comissário de bordo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-047",
+        "text": "Marinheiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-048",
+        "text": "Motoboy",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-049",
+        "text": "Caminhoneiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-050",
+        "text": "Jornalista",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-051",
+        "text": "Escritor",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-052",
+        "text": "Youtuber",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-053",
+        "text": "Apresentador",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-054",
+        "text": "Programador",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-055",
+        "text": "Cientista",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-056",
+        "text": "Psicólogo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-057",
+        "text": "Fisioterapeuta",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-058",
+        "text": "Nutricionista",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-059",
+        "text": "Farmacêutico",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-060",
+        "text": "Cirurgião",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-061",
+        "text": "Personal trainer",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-062",
+        "text": "Barbeiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-063",
+        "text": "Manicure",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-064",
+        "text": "Maquiador",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-065",
+        "text": "Tatuador",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-066",
+        "text": "Costureira",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-067",
+        "text": "Detetive",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-068",
+        "text": "Salva-vidas",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-069",
+        "text": "Segurança",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-070",
+        "text": "Porteiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-071",
+        "text": "Gari",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-072",
+        "text": "Jardineiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-073",
+        "text": "Agricultor",
+        "difficulty": "medio"
+      },
+      {
+        "id": "profissoes-074",
+        "text": "Sommelier",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-075",
+        "text": "Serralheiro",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-076",
+        "text": "Vidraceiro",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-077",
+        "text": "Dublê",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-078",
+        "text": "Maquinista",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-079",
+        "text": "Cinegrafista",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-080",
+        "text": "Tradutor",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-081",
+        "text": "Editor",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-082",
+        "text": "Publicitário",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-083",
+        "text": "Designer",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-084",
+        "text": "Biólogo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-085",
+        "text": "Químico",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-086",
+        "text": "Físico",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-087",
+        "text": "Astrônomo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-088",
+        "text": "Arqueólogo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-089",
+        "text": "Geólogo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-090",
+        "text": "Historiador",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-091",
+        "text": "Matemático",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-092",
+        "text": "Pediatra",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-093",
+        "text": "Oftalmologista",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-094",
+        "text": "Massagista",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-095",
+        "text": "Parteira",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-096",
+        "text": "Alfaiate",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-097",
+        "text": "Sapateiro",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-098",
+        "text": "Joalheiro",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-099",
+        "text": "Estilista",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "profissoes-100",
+        "text": "Delegado",
+        "difficulty": "dificil"
+      }
+    ]
+  },
+  {
+    "id": "comidas",
+    "name": "Comidas e bebidas",
+    "emoji": "🍔",
+    "cards": [
+      {
+        "id": "comidas-001",
+        "text": "Pizza",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-002",
+        "text": "Hambúrguer",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-003",
+        "text": "Cachorro-quente",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-004",
+        "text": "Lasanha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-005",
+        "text": "Macarrão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-006",
+        "text": "Churrasco",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-007",
+        "text": "Arroz",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-008",
+        "text": "Feijão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-009",
+        "text": "Batata frita",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-010",
+        "text": "Salada",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-011",
+        "text": "Sopa",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-012",
+        "text": "Feijoada",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-013",
+        "text": "Acarajé",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-014",
+        "text": "Coxinha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-015",
+        "text": "Pastel",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-016",
+        "text": "Pão de queijo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-017",
+        "text": "Pipoca",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-018",
+        "text": "Brigadeiro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-019",
+        "text": "Pudim",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-020",
+        "text": "Sorvete",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-021",
+        "text": "Açaí",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-022",
+        "text": "Bolo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-023",
+        "text": "Chocolate",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-024",
+        "text": "Banana",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-025",
+        "text": "Maçã",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-026",
+        "text": "Abacaxi",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-027",
+        "text": "Melancia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-028",
+        "text": "Manga",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-029",
+        "text": "Morango",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-030",
+        "text": "Uva",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-031",
+        "text": "Laranja",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-032",
+        "text": "Cenoura",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-033",
+        "text": "Cebola",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-034",
+        "text": "Tomate",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-035",
+        "text": "Milho",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-036",
+        "text": "Café",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-037",
+        "text": "Leite",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-038",
+        "text": "Suco de laranja",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-039",
+        "text": "Refrigerante",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-040",
+        "text": "Água de coco",
+        "difficulty": "facil"
+      },
+      {
+        "id": "comidas-041",
+        "text": "Sushi",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-042",
+        "text": "Taco",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-043",
+        "text": "Estrogonofe",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-044",
+        "text": "Farofa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-045",
+        "text": "Purê de batata",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-046",
+        "text": "Omelete",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-047",
+        "text": "Panqueca",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-048",
+        "text": "Nhoque",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-049",
+        "text": "Vatapá",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-050",
+        "text": "Moqueca",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-051",
+        "text": "Caruru",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-052",
+        "text": "Tapioca",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-053",
+        "text": "Cuscuz",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-054",
+        "text": "Carne de sol",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-055",
+        "text": "Empada",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-056",
+        "text": "Esfirra",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-057",
+        "text": "Quibe",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-058",
+        "text": "Misto-quente",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-059",
+        "text": "Amendoim",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-060",
+        "text": "Beijinho",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-061",
+        "text": "Cocada",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-062",
+        "text": "Paçoca",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-063",
+        "text": "Pé de moleque",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-064",
+        "text": "Churros",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-065",
+        "text": "Picolé",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-066",
+        "text": "Torta",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-067",
+        "text": "Gelatina",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-068",
+        "text": "Mamão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-069",
+        "text": "Abacate",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-070",
+        "text": "Jaca",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-071",
+        "text": "Caju",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-072",
+        "text": "Goiaba",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-073",
+        "text": "Maracujá",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-074",
+        "text": "Jabuticaba",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-075",
+        "text": "Alho",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-076",
+        "text": "Alface",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-077",
+        "text": "Brócolis",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-078",
+        "text": "Abóbora",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-079",
+        "text": "Chá",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-080",
+        "text": "Caldo de cana",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-081",
+        "text": "Vitamina",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-082",
+        "text": "Limonada",
+        "difficulty": "medio"
+      },
+      {
+        "id": "comidas-083",
+        "text": "Risoto",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-084",
+        "text": "Abará",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-085",
+        "text": "Baião de dois",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-086",
+        "text": "Enroladinho de salsicha",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-087",
+        "text": "Quindim",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-088",
+        "text": "Sonho",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-089",
+        "text": "Rabanada",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-090",
+        "text": "Brownie",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-091",
+        "text": "Cookie",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-092",
+        "text": "Mousse",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-093",
+        "text": "Cajá",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-094",
+        "text": "Umbu",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-095",
+        "text": "Acerola",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-096",
+        "text": "Pitanga",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-097",
+        "text": "Graviola",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-098",
+        "text": "Beterraba",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-099",
+        "text": "Quiabo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "comidas-100",
+        "text": "Achocolatado",
+        "difficulty": "dificil"
+      }
+    ]
+  },
+  {
+    "id": "personalidades",
+    "name": "Personalidades",
+    "emoji": "⭐",
+    "cards": [
+      {
+        "id": "personalidades-001",
+        "text": "Pelé",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-002",
+        "text": "Neymar",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-003",
+        "text": "Ronaldinho Gaúcho",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-004",
+        "text": "Ayrton Senna",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-005",
+        "text": "Messi",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-006",
+        "text": "Cristiano Ronaldo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-007",
+        "text": "Anitta",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-008",
+        "text": "Ivete Sangalo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-009",
+        "text": "Roberto Carlos",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-010",
+        "text": "Michael Jackson",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-011",
+        "text": "Madonna",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-012",
+        "text": "Taylor Swift",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-013",
+        "text": "Silvio Santos",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-014",
+        "text": "Xuxa",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-015",
+        "text": "Faustão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-016",
+        "text": "Ana Maria Braga",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-017",
+        "text": "Luciano Huck",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-018",
+        "text": "Albert Einstein",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-019",
+        "text": "Princesa Isabel",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-020",
+        "text": "Shakira",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personalidades-021",
+        "text": "Marta",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-022",
+        "text": "Ronaldo Fenômeno",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-023",
+        "text": "Rebeca Andrade",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-024",
+        "text": "Vinícius Júnior",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-025",
+        "text": "Maradona",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-026",
+        "text": "Usain Bolt",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-027",
+        "text": "Michael Jordan",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-028",
+        "text": "Michael Phelps",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-029",
+        "text": "Muhammad Ali",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-030",
+        "text": "Caetano Veloso",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-031",
+        "text": "Gilberto Gil",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-032",
+        "text": "Daniela Mercury",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-033",
+        "text": "Rita Lee",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-034",
+        "text": "Tim Maia",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-035",
+        "text": "Ludmilla",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-036",
+        "text": "Carlinhos Brown",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-037",
+        "text": "Elvis Presley",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-038",
+        "text": "Freddie Mercury",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-039",
+        "text": "Beyoncé",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-040",
+        "text": "Rihanna",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-041",
+        "text": "Lady Gaga",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-042",
+        "text": "Bob Marley",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-043",
+        "text": "Rodrigo Faro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-044",
+        "text": "Eliana",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-045",
+        "text": "Ratinho",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-046",
+        "text": "Fernanda Montenegro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-047",
+        "text": "Fernanda Torres",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-048",
+        "text": "Wagner Moura",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-049",
+        "text": "Lázaro Ramos",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-050",
+        "text": "Renato Aragão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-051",
+        "text": "Paulo Gustavo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-052",
+        "text": "Tatá Werneck",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-053",
+        "text": "Charlie Chaplin",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-054",
+        "text": "Marilyn Monroe",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-055",
+        "text": "Leonardo DiCaprio",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-056",
+        "text": "Will Smith",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-057",
+        "text": "Tom Cruise",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-058",
+        "text": "Angelina Jolie",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-059",
+        "text": "Brad Pitt",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-060",
+        "text": "Jackie Chan",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-061",
+        "text": "Dwayne Johnson",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-062",
+        "text": "Isaac Newton",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-063",
+        "text": "Santos Dumont",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-064",
+        "text": "Steve Jobs",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-065",
+        "text": "Bill Gates",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-066",
+        "text": "Leonardo da Vinci",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-067",
+        "text": "Mozart",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-068",
+        "text": "Beethoven",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-069",
+        "text": "Cleópatra",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-070",
+        "text": "Napoleão Bonaparte",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-071",
+        "text": "Dom Pedro I",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-072",
+        "text": "Tiradentes",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personalidades-073",
+        "text": "Gustavo Kuerten",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-074",
+        "text": "Daiane dos Santos",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-075",
+        "text": "Simone Biles",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-076",
+        "text": "Serena Williams",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-077",
+        "text": "Lewis Hamilton",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-078",
+        "text": "Celso Portiolli",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-079",
+        "text": "Serginho Groisman",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-080",
+        "text": "Taís Araújo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-081",
+        "text": "Selton Mello",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-082",
+        "text": "Tony Ramos",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-083",
+        "text": "Keanu Reeves",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-084",
+        "text": "Marie Curie",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-085",
+        "text": "Charles Darwin",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-086",
+        "text": "Galileu Galilei",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-087",
+        "text": "Nikola Tesla",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-088",
+        "text": "Stephen Hawking",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-089",
+        "text": "Pablo Picasso",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-090",
+        "text": "Vincent van Gogh",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-091",
+        "text": "Frida Kahlo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-092",
+        "text": "William Shakespeare",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-093",
+        "text": "Machado de Assis",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-094",
+        "text": "Jorge Amado",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-095",
+        "text": "Monteiro Lobato",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-096",
+        "text": "Júlio César",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-097",
+        "text": "Zumbi dos Palmares",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-098",
+        "text": "Gandhi",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-099",
+        "text": "Martin Luther King",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personalidades-100",
+        "text": "Nelson Mandela",
+        "difficulty": "dificil"
+      }
+    ]
+  },
+  {
+    "id": "objetos",
+    "name": "Objetos",
+    "emoji": "📦",
+    "cards": [
+      {
+        "id": "objetos-001",
+        "text": "Cadeira",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-002",
+        "text": "Mesa",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-003",
+        "text": "Cama",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-004",
+        "text": "Sofá",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-005",
+        "text": "Espelho",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-006",
+        "text": "Travesseiro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-007",
+        "text": "Geladeira",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-008",
+        "text": "Fogão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-009",
+        "text": "Garfo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-010",
+        "text": "Colher",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-011",
+        "text": "Faca",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-012",
+        "text": "Prato",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-013",
+        "text": "Copo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-014",
+        "text": "Televisão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-015",
+        "text": "Controle remoto",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-016",
+        "text": "Celular",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-017",
+        "text": "Computador",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-018",
+        "text": "Fone de ouvido",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-019",
+        "text": "Lápis",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-020",
+        "text": "Caneta",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-021",
+        "text": "Borracha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-022",
+        "text": "Caderno",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-023",
+        "text": "Tesoura",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-024",
+        "text": "Mochila",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-025",
+        "text": "Martelo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-026",
+        "text": "Escada",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-027",
+        "text": "Vassoura",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-028",
+        "text": "Balde",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-029",
+        "text": "Escova de dentes",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-030",
+        "text": "Pente",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-031",
+        "text": "Sabonete",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-032",
+        "text": "Toalha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-033",
+        "text": "Óculos",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-034",
+        "text": "Relógio",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-035",
+        "text": "Guarda-chuva",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-036",
+        "text": "Chave",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-037",
+        "text": "Boné",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-038",
+        "text": "Violão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-039",
+        "text": "Bola",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-040",
+        "text": "Bicicleta",
+        "difficulty": "facil"
+      },
+      {
+        "id": "objetos-041",
+        "text": "Armário",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-042",
+        "text": "Estante",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-043",
+        "text": "Tapete",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-044",
+        "text": "Cortina",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-045",
+        "text": "Micro-ondas",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-046",
+        "text": "Liquidificador",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-047",
+        "text": "Batedeira",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-048",
+        "text": "Panela de pressão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-049",
+        "text": "Frigideira",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-050",
+        "text": "Xícara",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-051",
+        "text": "Teclado",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-052",
+        "text": "Mouse",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-053",
+        "text": "Carregador",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-054",
+        "text": "Videogame",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-055",
+        "text": "Câmera fotográfica",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-056",
+        "text": "Apontador",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-057",
+        "text": "Régua",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-058",
+        "text": "Grampeador",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-059",
+        "text": "Cola",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-060",
+        "text": "Chave de fenda",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-061",
+        "text": "Serrote",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-062",
+        "text": "Alicate",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-063",
+        "text": "Furadeira",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-064",
+        "text": "Prego",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-065",
+        "text": "Parafuso",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-066",
+        "text": "Lanterna",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-067",
+        "text": "Rodo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-068",
+        "text": "Esponja",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-069",
+        "text": "Aspirador de pó",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-070",
+        "text": "Ferro de passar",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-071",
+        "text": "Máquina de lavar",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-072",
+        "text": "Lixeira",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-073",
+        "text": "Secador de cabelo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-074",
+        "text": "Papel higiênico",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-075",
+        "text": "Perfume",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-076",
+        "text": "Carteira",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-077",
+        "text": "Cadeado",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-078",
+        "text": "Cinto",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-079",
+        "text": "Anel",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-080",
+        "text": "Colar",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-081",
+        "text": "Pandeiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-082",
+        "text": "Pipa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-083",
+        "text": "Rede de dormir",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-084",
+        "text": "Ventilador",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-085",
+        "text": "Despertador",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-086",
+        "text": "Vela",
+        "difficulty": "medio"
+      },
+      {
+        "id": "objetos-087",
+        "text": "Torradeira",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-088",
+        "text": "Cafeteira",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-089",
+        "text": "Chaleira",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-090",
+        "text": "Concha",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-091",
+        "text": "Ralador",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-092",
+        "text": "Abridor de latas",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-093",
+        "text": "Saca-rolhas",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-094",
+        "text": "Trena",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-095",
+        "text": "Pregador de roupa",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-096",
+        "text": "Desentupidor",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-097",
+        "text": "Barbeador",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-098",
+        "text": "Cotonete",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-099",
+        "text": "Cortador de unha",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "objetos-100",
+        "text": "Ampulheta",
+        "difficulty": "dificil"
+      }
+    ]
+  },
+  {
+    "id": "esportes",
+    "name": "Esportes e brincadeiras",
+    "emoji": "⚽",
+    "cards": [
+      {
+        "id": "esportes-001",
+        "text": "Futebol",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-002",
+        "text": "Vôlei",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-003",
+        "text": "Basquete",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-004",
+        "text": "Tênis",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-005",
+        "text": "Natação",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-006",
+        "text": "Surfe",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-007",
+        "text": "Judô",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-008",
+        "text": "Boxe",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-009",
+        "text": "Capoeira",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-010",
+        "text": "Maratona",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-011",
+        "text": "Skate",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-012",
+        "text": "Boliche",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-013",
+        "text": "Fórmula 1",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-014",
+        "text": "Xadrez",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-015",
+        "text": "Dominó",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-016",
+        "text": "Bingo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-017",
+        "text": "Quebra-cabeça",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-018",
+        "text": "Jogo da velha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-019",
+        "text": "Amarelinha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-020",
+        "text": "Esconde-esconde",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-021",
+        "text": "Pega-pega",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-022",
+        "text": "Pular corda",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-023",
+        "text": "Cabo de guerra",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-024",
+        "text": "Dança das cadeiras",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-025",
+        "text": "Estátua",
+        "difficulty": "facil"
+      },
+      {
+        "id": "esportes-026",
+        "text": "Handebol",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-027",
+        "text": "Tênis de mesa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-028",
+        "text": "Beisebol",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-029",
+        "text": "Futsal",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-030",
+        "text": "Mergulho",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-031",
+        "text": "Caratê",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-032",
+        "text": "Taekwondo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-033",
+        "text": "Jiu-jítsu",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-034",
+        "text": "Esgrima",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-035",
+        "text": "Sumô",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-036",
+        "text": "Salto com vara",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-037",
+        "text": "Salto em distância",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-038",
+        "text": "Arremesso de peso",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-039",
+        "text": "Ginástica artística",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-040",
+        "text": "Levantamento de peso",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-041",
+        "text": "Tiro com arco",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-042",
+        "text": "Golfe",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-043",
+        "text": "Sinuca",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-044",
+        "text": "Dardos",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-045",
+        "text": "Patinação no gelo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-046",
+        "text": "Esqui",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-047",
+        "text": "Ciclismo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-048",
+        "text": "Motocross",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-049",
+        "text": "Kart",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-050",
+        "text": "Rapel",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-051",
+        "text": "Paraquedismo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-052",
+        "text": "Escalada",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-053",
+        "text": "Asa-delta",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-054",
+        "text": "Bungee jump",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-055",
+        "text": "Futevôlei",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-056",
+        "text": "Vôlei de praia",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-057",
+        "text": "Frescobol",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-058",
+        "text": "Damas",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-059",
+        "text": "Baralho",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-060",
+        "text": "Forca",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-061",
+        "text": "Totó",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-062",
+        "text": "Palavras cruzadas",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-063",
+        "text": "Queimada",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-064",
+        "text": "Cabra-cega",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-065",
+        "text": "Elástico",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-066",
+        "text": "Bambolê",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-067",
+        "text": "Pião",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-068",
+        "text": "Bola de gude",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-069",
+        "text": "Corrida de saco",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-070",
+        "text": "Ovo na colher",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-071",
+        "text": "Passa anel",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-072",
+        "text": "Telefone sem fio",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-073",
+        "text": "Batata quente",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-074",
+        "text": "Morto-vivo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "esportes-075",
+        "text": "Badminton",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-076",
+        "text": "Rúgbi",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-077",
+        "text": "Iatismo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-078",
+        "text": "Remo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-079",
+        "text": "Canoagem",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-080",
+        "text": "Polo aquático",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-081",
+        "text": "Saltos ornamentais",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-082",
+        "text": "Nado artístico",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-083",
+        "text": "Windsurfe",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-084",
+        "text": "Luta greco-romana",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-085",
+        "text": "Muay thai",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-086",
+        "text": "Atletismo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-087",
+        "text": "Lançamento de dardo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-088",
+        "text": "Corrida de revezamento",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-089",
+        "text": "Corrida com barreiras",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-090",
+        "text": "Triatlo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-091",
+        "text": "Marcha atlética",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-092",
+        "text": "Ginástica rítmica",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-093",
+        "text": "Trampolim",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-094",
+        "text": "Hipismo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-095",
+        "text": "Snowboard",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-096",
+        "text": "Parapente",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-097",
+        "text": "Rafting",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-098",
+        "text": "Slackline",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-099",
+        "text": "Parkour",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "esportes-100",
+        "text": "Adedonha",
+        "difficulty": "dificil"
+      }
+    ]
+  },
+  {
+    "id": "lugares",
+    "name": "Lugares",
+    "emoji": "🌍",
+    "cards": [
+      {
+        "id": "lugares-001",
+        "text": "Brasil",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-002",
+        "text": "Argentina",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-003",
+        "text": "Estados Unidos",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-004",
+        "text": "Japão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-005",
+        "text": "China",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-006",
+        "text": "Salvador",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-007",
+        "text": "Rio de Janeiro",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-008",
+        "text": "São Paulo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-009",
+        "text": "Paris",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-010",
+        "text": "Torre Eiffel",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-011",
+        "text": "Cristo Redentor",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-012",
+        "text": "Estátua da Liberdade",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-013",
+        "text": "Disney",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-014",
+        "text": "Escola",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-015",
+        "text": "Hospital",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-016",
+        "text": "Farmácia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-017",
+        "text": "Padaria",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-018",
+        "text": "Supermercado",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-019",
+        "text": "Feira",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-020",
+        "text": "Shopping",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-021",
+        "text": "Banco",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-022",
+        "text": "Praia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-023",
+        "text": "Piscina",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-024",
+        "text": "Parque",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-025",
+        "text": "Zoológico",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-026",
+        "text": "Circo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-027",
+        "text": "Cinema",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-028",
+        "text": "Aeroporto",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-029",
+        "text": "Igreja",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-030",
+        "text": "Academia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-031",
+        "text": "Restaurante",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-032",
+        "text": "Fazenda",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-033",
+        "text": "Floresta",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-034",
+        "text": "Ilha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-035",
+        "text": "Castelo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "lugares-036",
+        "text": "Canadá",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-037",
+        "text": "México",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-038",
+        "text": "Portugal",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-039",
+        "text": "Espanha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-040",
+        "text": "França",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-041",
+        "text": "Itália",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-042",
+        "text": "Alemanha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-043",
+        "text": "Inglaterra",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-044",
+        "text": "Índia",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-045",
+        "text": "Rússia",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-046",
+        "text": "Egito",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-047",
+        "text": "Austrália",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-048",
+        "text": "Brasília",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-049",
+        "text": "Recife",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-050",
+        "text": "Londres",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-051",
+        "text": "Nova York",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-052",
+        "text": "Muralha da China",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-053",
+        "text": "Pirâmides de Gizé",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-054",
+        "text": "Coliseu",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-055",
+        "text": "Torre de Pisa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-056",
+        "text": "Big Ben",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-057",
+        "text": "Pelourinho",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-058",
+        "text": "Elevador Lacerda",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-059",
+        "text": "Farol da Barra",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-060",
+        "text": "Pão de Açúcar",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-061",
+        "text": "Cataratas do Iguaçu",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-062",
+        "text": "Fernando de Noronha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-063",
+        "text": "Amazônia",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-064",
+        "text": "Polo Norte",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-065",
+        "text": "Veneza",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-066",
+        "text": "Las Vegas",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-067",
+        "text": "Correios",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-068",
+        "text": "Delegacia",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-069",
+        "text": "Teatro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-070",
+        "text": "Museu",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-071",
+        "text": "Biblioteca",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-072",
+        "text": "Estádio",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-073",
+        "text": "Rodoviária",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-074",
+        "text": "Estação de metrô",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-075",
+        "text": "Posto de gasolina",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-076",
+        "text": "Cemitério",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-077",
+        "text": "Salão de beleza",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-078",
+        "text": "Caverna",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-079",
+        "text": "Vulcão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-080",
+        "text": "Cachoeira",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-081",
+        "text": "Farol",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-082",
+        "text": "Acampamento",
+        "difficulty": "medio"
+      },
+      {
+        "id": "lugares-083",
+        "text": "África do Sul",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-084",
+        "text": "Grécia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-085",
+        "text": "Angola",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-086",
+        "text": "Manaus",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-087",
+        "text": "Tóquio",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-088",
+        "text": "Taj Mahal",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-089",
+        "text": "Machu Picchu",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-090",
+        "text": "Lençóis Maranhenses",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-091",
+        "text": "Chapada Diamantina",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-092",
+        "text": "Pantanal",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-093",
+        "text": "Deserto do Saara",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-094",
+        "text": "Monte Everest",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-095",
+        "text": "Antártida",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-096",
+        "text": "Grand Canyon",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-097",
+        "text": "Rio Nilo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-098",
+        "text": "Havaí",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-099",
+        "text": "Porto",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "lugares-100",
+        "text": "Estação espacial",
+        "difficulty": "dificil"
+      }
+    ]
+  },
+  {
+    "id": "personagens",
+    "name": "Personagens",
+    "emoji": "🦸",
+    "cards": [
+      {
+        "id": "personagens-001",
+        "text": "Mickey Mouse",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-002",
+        "text": "Pato Donald",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-003",
+        "text": "Minnie",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-004",
+        "text": "Tom e Jerry",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-005",
+        "text": "Scooby-Doo",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-006",
+        "text": "Mônica",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-007",
+        "text": "Cebolinha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-008",
+        "text": "Cascão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-009",
+        "text": "Magali",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-010",
+        "text": "Bob Esponja",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-011",
+        "text": "Patrick Estrela",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-012",
+        "text": "Homer Simpson",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-013",
+        "text": "Peppa Pig",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-014",
+        "text": "Galinha Pintadinha",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-015",
+        "text": "Pikachu",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-016",
+        "text": "Super Mario",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-017",
+        "text": "Sonic",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-018",
+        "text": "Superman",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-019",
+        "text": "Batman",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-020",
+        "text": "Hulk",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-021",
+        "text": "Harry Potter",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-022",
+        "text": "Elsa",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-023",
+        "text": "Olaf",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-024",
+        "text": "Simba",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-025",
+        "text": "Woody",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-026",
+        "text": "Minions",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-027",
+        "text": "Chapeuzinho Vermelho",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-028",
+        "text": "Lobo Mau",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-029",
+        "text": "Chaves",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-030",
+        "text": "Papai Noel",
+        "difficulty": "facil"
+      },
+      {
+        "id": "personagens-031",
+        "text": "Pateta",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-032",
+        "text": "Pernalonga",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-033",
+        "text": "Piu-Piu",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-034",
+        "text": "Popeye",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-035",
+        "text": "Pica-Pau",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-036",
+        "text": "Pantera Cor-de-Rosa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-037",
+        "text": "Garfield",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-038",
+        "text": "Snoopy",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-039",
+        "text": "Chico Bento",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-040",
+        "text": "Emília",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-041",
+        "text": "Cuca",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-042",
+        "text": "Lula Molusco",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-043",
+        "text": "Bart Simpson",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-044",
+        "text": "Dora, a Aventureira",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-045",
+        "text": "Ben 10",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-046",
+        "text": "Goku",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-047",
+        "text": "Naruto",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-048",
+        "text": "Luigi",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-049",
+        "text": "Pac-Man",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-050",
+        "text": "Mulher-Gato",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-051",
+        "text": "Flash",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-052",
+        "text": "Thor",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-053",
+        "text": "Capitão América",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-054",
+        "text": "Wolverine",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-055",
+        "text": "Darth Vader",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-056",
+        "text": "Yoda",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-057",
+        "text": "Zorro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-058",
+        "text": "Timão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-059",
+        "text": "Buzz Lightyear",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-060",
+        "text": "Stitch",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-061",
+        "text": "Mulan",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-062",
+        "text": "Rapunzel",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-063",
+        "text": "Pinóquio",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-064",
+        "text": "Peter Pan",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-065",
+        "text": "Capitão Gancho",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-066",
+        "text": "Alice",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-067",
+        "text": "Robin Hood",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-068",
+        "text": "Drácula",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-069",
+        "text": "Frankenstein",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-070",
+        "text": "Quico",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-071",
+        "text": "Chiquinha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-072",
+        "text": "Seu Madruga",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-073",
+        "text": "Chapolin Colorado",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-074",
+        "text": "Mr. Bean",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-075",
+        "text": "Wandinha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-076",
+        "text": "Coelho da Páscoa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-077",
+        "text": "Fada do Dente",
+        "difficulty": "medio"
+      },
+      {
+        "id": "personagens-078",
+        "text": "Tio Patinhas",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-079",
+        "text": "Pluto",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-080",
+        "text": "Patolino",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-081",
+        "text": "Frajola",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-082",
+        "text": "Salsicha",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-083",
+        "text": "Fred Flintstone",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-084",
+        "text": "Papa-Léguas",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-085",
+        "text": "Menino Maluquinho",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-086",
+        "text": "Visconde de Sabugosa",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-087",
+        "text": "Narizinho",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-088",
+        "text": "Jimmy Neutron",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-089",
+        "text": "Luffy",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-090",
+        "text": "Sailor Moon",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-091",
+        "text": "Lara Croft",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-092",
+        "text": "Viúva Negra",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-093",
+        "text": "Aquaman",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-094",
+        "text": "Hermione",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-095",
+        "text": "Gandalf",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-096",
+        "text": "Frodo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-097",
+        "text": "Sherlock Holmes",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-098",
+        "text": "James Bond",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-099",
+        "text": "Jack Sparrow",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "personagens-100",
+        "text": "Rainha de Copas",
+        "difficulty": "dificil"
+      }
+    ]
+  },
+  {
+    "id": "brasil",
+    "name": "Coisas do Brasil",
+    "emoji": "🌴",
+    "cards": [
+      {
+        "id": "brasil-001",
+        "text": "Carnaval",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-002",
+        "text": "Festa Junina",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-003",
+        "text": "Amigo secreto",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-004",
+        "text": "Réveillon",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-005",
+        "text": "Samba",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-006",
+        "text": "Forró",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-007",
+        "text": "Saci-Pererê",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-008",
+        "text": "Lobisomem",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-009",
+        "text": "Trio elétrico",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-010",
+        "text": "Fantasia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-011",
+        "text": "Confete",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-012",
+        "text": "Fogueira",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-013",
+        "text": "Havaianas",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-014",
+        "text": "Guaraná",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-015",
+        "text": "Novela",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-016",
+        "text": "Big Brother Brasil",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-017",
+        "text": "Boleto",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-018",
+        "text": "Pix",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-019",
+        "text": "Feriadão",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-020",
+        "text": "Bandeira do Brasil",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-021",
+        "text": "Seleção Brasileira",
+        "difficulty": "facil"
+      },
+      {
+        "id": "brasil-022",
+        "text": "Lavagem do Bonfim",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-023",
+        "text": "Festa de Iemanjá",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-024",
+        "text": "Axé",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-025",
+        "text": "Frevo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-026",
+        "text": "Pagode",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-027",
+        "text": "Sertanejo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-028",
+        "text": "Funk",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-029",
+        "text": "Berimbau",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-030",
+        "text": "Cavaquinho",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-031",
+        "text": "Triângulo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-032",
+        "text": "Sanfona",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-033",
+        "text": "Apito",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-034",
+        "text": "Curupira",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-035",
+        "text": "Iara",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-036",
+        "text": "Boto-cor-de-rosa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-037",
+        "text": "Mula sem cabeça",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-038",
+        "text": "Vitória-régia",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-039",
+        "text": "Abadá",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-040",
+        "text": "Serpentina",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-041",
+        "text": "Quadrilha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-042",
+        "text": "Bandeirinha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-043",
+        "text": "Canga",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-044",
+        "text": "Fitinha do Bonfim",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-045",
+        "text": "Filtro de barro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-046",
+        "text": "Cadeira de plástico",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-047",
+        "text": "Copo americano",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-048",
+        "text": "Pinguim de geladeira",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-049",
+        "text": "Saco de sacolas",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-050",
+        "text": "Pote de sorvete com feijão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-051",
+        "text": "Caipirinha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-052",
+        "text": "Chimarrão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-053",
+        "text": "Cachaça",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-054",
+        "text": "Pão na chapa",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-055",
+        "text": "Romeu e Julieta",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-056",
+        "text": "Canjica",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-057",
+        "text": "Pamonha",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-058",
+        "text": "Quentão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-059",
+        "text": "Boteco",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-060",
+        "text": "Fila do banco",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-061",
+        "text": "Jangada",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-062",
+        "text": "Rodeio",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-063",
+        "text": "Pelada de domingo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-064",
+        "text": "Horário eleitoral",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-065",
+        "text": "Loteria",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-066",
+        "text": "CPF na nota",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-067",
+        "text": "Décimo terceiro",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-068",
+        "text": "Vale-refeição",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-069",
+        "text": "Hino Nacional",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-070",
+        "text": "Maracanã",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-071",
+        "text": "Sambódromo",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-072",
+        "text": "Favela",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-073",
+        "text": "Sertão",
+        "difficulty": "medio"
+      },
+      {
+        "id": "brasil-074",
+        "text": "Círio de Nazaré",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-075",
+        "text": "Festa de Parintins",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-076",
+        "text": "Oktoberfest",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-077",
+        "text": "Micareta",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-078",
+        "text": "Maracatu",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-079",
+        "text": "Bossa nova",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-080",
+        "text": "Arrocha",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-081",
+        "text": "Cuíca",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-082",
+        "text": "Zabumba",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-083",
+        "text": "Timbau",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-084",
+        "text": "Agogô",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-085",
+        "text": "Atabaque",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-086",
+        "text": "Boitatá",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-087",
+        "text": "Negrinho do Pastoreio",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-088",
+        "text": "Caipora",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-089",
+        "text": "Pau de sebo",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-090",
+        "text": "Correio elegante",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-091",
+        "text": "Capa de botijão",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-092",
+        "text": "Tereré",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-093",
+        "text": "Mutirão",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-094",
+        "text": "Jeitinho brasileiro",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-095",
+        "text": "Cordel",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-096",
+        "text": "Repente",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-097",
+        "text": "Vaquejada",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-098",
+        "text": "Mandacaru",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-099",
+        "text": "Pau-brasil",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "brasil-100",
+        "text": "Ipê",
+        "difficulty": "dificil"
+      }
+    ]
+  }
+]
