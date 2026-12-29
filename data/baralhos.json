@@ -506,7 +506,7 @@
       },
       {
         "id": "animais-101",
-        "text": "Camundongo",
+        "text": "Carcará",
         "difficulty": "facil"
       },
       {
@@ -521,7 +521,7 @@
       },
       {
         "id": "animais-104",
-        "text": "Bode",
+        "text": "Quokka",
         "difficulty": "facil"
       },
       {
@@ -1326,7 +1326,7 @@
       },
       {
         "id": "animais-265",
-        "text": "Jumento",
+        "text": "Caracal",
         "difficulty": "medio"
       },
       {
@@ -1563,8 +1563,8 @@
       },
       {
         "id": "filmes-011",
-        "text": "Vingadores: Ultimato",
-        "difficulty": "facil"
+        "text": "O Menino que Descobriu o Vento",
+        "difficulty": "medio"
       },
       {
         "id": "filmes-012",
@@ -3530,7 +3530,7 @@
       },
       {
         "id": "profissoes-103",
-        "text": "Sorveteiro ambulante",
+        "text": "Leiturista",
         "difficulty": "medio"
       },
       {
@@ -3550,7 +3550,7 @@
       },
       {
         "id": "profissoes-107",
-        "text": "UX designer",
+        "text": "Atendente de farmácia",
         "difficulty": "facil"
       },
       {
@@ -4425,7 +4425,7 @@
       },
       {
         "id": "profissoes-282",
-        "text": "Chef de confeitaria",
+        "text": "Técnico em segurança do trabalho",
         "difficulty": "medio"
       },
       {
@@ -5047,7 +5047,7 @@
       },
       {
         "id": "comidas-105",
-        "text": "Cará",
+        "text": "Cevada",
         "difficulty": "facil"
       },
       {
@@ -5677,7 +5677,7 @@
       },
       {
         "id": "comidas-231",
-        "text": "Cural",
+        "text": "Curau",
         "difficulty": "medio"
       },
       {
@@ -8836,7 +8836,7 @@
       },
       {
         "id": "objetos-260",
-        "text": "Tapete de banheiro",
+        "text": "Móbile",
         "difficulty": "medio"
       },
       {
@@ -9638,7 +9638,7 @@
       },
       {
         "id": "esportes-119",
-        "text": "Futebol de mesa",
+        "text": "Cróquete",
         "difficulty": "medio"
       },
       {
@@ -9848,7 +9848,7 @@
       },
       {
         "id": "esportes-161",
-        "text": "Pião de corda",
+        "text": "Footbag",
         "difficulty": "medio"
       },
       {
@@ -9998,7 +9998,7 @@
       },
       {
         "id": "esportes-191",
-        "text": "Flag football",
+        "text": "Mushing",
         "difficulty": "dificil"
       },
       {
@@ -10023,7 +10023,7 @@
       },
       {
         "id": "esportes-196",
-        "text": "Rugby sevens",
+        "text": "Rugby",
         "difficulty": "dificil"
       },
       {
@@ -10043,7 +10043,7 @@
       },
       {
         "id": "esportes-200",
-        "text": "Ciclismo mountain bike",
+        "text": "Roller derby",
         "difficulty": "dificil"
       },
       {
@@ -10660,7 +10660,7 @@
       },
       {
         "id": "lugares-022",
-        "text": "Praia",
+        "text": "Avenida",
         "difficulty": "facil"
       },
       {
@@ -10720,7 +10720,7 @@
       },
       {
         "id": "lugares-034",
-        "text": "Ilha",
+        "text": "Aldeia indígena",
         "difficulty": "facil"
       },
       {
@@ -11710,7 +11710,7 @@
       },
       {
         "id": "lugares-232",
-        "text": "Albergue",
+        "text": "Estação meteorológica",
         "difficulty": "medio"
       },
       {
@@ -12582,7 +12582,7 @@
       },
       {
         "id": "personagens-105",
-        "text": "Dona Clotilde",
+        "text": "Nino",
         "difficulty": "facil"
       },
       {
@@ -13629,7 +13629,7 @@
       },
       {
         "id": "brasil-013",
-        "text": "Havaianas",
+        "text": "Paredão de som",
         "difficulty": "facil"
       },
       {
@@ -13794,12 +13794,12 @@
       },
       {
         "id": "brasil-046",
-        "text": "Cadeira de plástico",
+        "text": "Carro de boi",
         "difficulty": "medio"
       },
       {
         "id": "brasil-047",
-        "text": "Copo americano",
+        "text": "Mamulengo",
         "difficulty": "medio"
       },
       {
@@ -14074,7 +14074,7 @@
       },
       {
         "id": "brasil-102",
-        "text": "Pão de queijo mineiro",
+        "text": "Cangaço",
         "difficulty": "medio"
       },
       {
@@ -14089,7 +14089,7 @@
       },
       {
         "id": "brasil-105",
-        "text": "Samba-reggae",
+        "text": "Lundu",
         "difficulty": "facil"
       },
       {
@@ -14179,7 +14179,7 @@
       },
       {
         "id": "brasil-123",
-        "text": "Cadeira na calçada",
+        "text": "Lenda da Loira do Banheiro",
         "difficulty": "medio"
       },
       {
@@ -14264,7 +14264,7 @@
       },
       {
         "id": "brasil-140",
-        "text": "Frescobol na praia",
+        "text": "Marabaixo",
         "difficulty": "medio"
       },
       {
@@ -14344,7 +14344,7 @@
       },
       {
         "id": "brasil-156",
-        "text": "Churrasquinho de rua",
+        "text": "Batalha de rima",
         "difficulty": "medio"
       },
       {
@@ -14354,7 +14354,7 @@
       },
       {
         "id": "brasil-158",
-        "text": "Churrasco na laje",
+        "text": "Seresta na praça",
         "difficulty": "medio"
       },
       {
